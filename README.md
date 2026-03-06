@@ -1,0 +1,2 @@
+# ICYzNumerologyBot
+Telegram Numerology Bot
